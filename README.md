@@ -1,6 +1,6 @@
 # Abroad Application Tracker
 
-Manage university applications, deadlines, status, and document checklists. Records are saved locally and can be exported as JSON.
+Manage university applications, deadlines, status, and document checklists. Records are saved locally and can be exported and restored as JSON.
 
 ## Run locally
 
@@ -16,7 +16,11 @@ In Settings → Pages select Deploy from a branch, main, / (root). Confirm the d
 
 ## Limitations
 
-No server, cloud synchronization, import or sensitive document storage. Browser storage may be cleared.
+No server, cloud synchronization or sensitive document storage. Browser storage may be cleared.
+
+## Automated tests
+
+Run `node --test model.test.js` using Node.js 22. [Data model and backup design](docs/data-model.md).
 
 ## Manual smoke check
 
